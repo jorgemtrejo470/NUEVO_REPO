@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Shopping List</string>
+
+    <string name="titulo">My shopping list</string>
+    <string name="nombre_articulo">Item name</string>
+    <string name="cantidad">Quantity</string>
+    <string name="anadir">Add</string>
+    <string name="eliminar">Delete</string>
+    <string name="seleccionar_articulo">Select item</string>
+
+    <string name="error_nombre">Enter the item name</string>
+    <string name="error_cantidad">Enter a valid quantity</string>
+    <string name="articulo_anadido">Item added</string>
+    <string name="articulo_eliminado">Item deleted</string>
+
+    <string name="menu_anadir">Add item</string>
+    <string name="menu_eliminar">Delete item</string>
+</resources>
